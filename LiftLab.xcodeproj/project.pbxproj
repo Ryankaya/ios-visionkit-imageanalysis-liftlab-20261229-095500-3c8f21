@@ -1,0 +1,386 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0E998235E7AF433E954571A5 /* StickerShelfView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53118292F4E71AA43DD3B6D7 /* StickerShelfView.swift */; };
+		297F6B5B84A67F81AAD4E7A8 /* LiftLabApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 414CA623B37C9738598AB336 /* LiftLabApp.swift */; };
+		2C28DC91EA5FEBB693BFE7EC /* StickerStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E61F9AE842770EA34C1D3AE /* StickerStore.swift */; };
+		3A5D051C4507260AF21522B9 /* RootTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DFB1D16198FBADC0275159ED /* RootTabView.swift */; };
+		4BEA1BCA6CCC709AEE93CE59 /* ImageAnalysisService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5219BCFDAD15242B43A52F8C /* ImageAnalysisService.swift */; };
+		5805140F9BCA0AF835CCC5ED /* AnalyzeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 58B2E3AA6D4E5E9F08C74033 /* AnalyzeView.swift */; };
+		86506554058ECF0ED814A4B7 /* AnalyzeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67AEA5EAC3535280D994F505 /* AnalyzeViewModel.swift */; };
+		C55C3B33AA3D5FFFA656F619 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F5F7E0555095567F5C2319D /* Models.swift */; };
+		C9D2D9E29228C625F3790B42 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 37DD548986CDADC7A7278478 /* Assets.xcassets */; };
+		D3A53D7012C8801EEDC34BCB /* InteractiveImageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F92F5475FAF23F18DAD5A17 /* InteractiveImageView.swift */; };
+		D56363173917529B12EF68D5 /* StickerShelfViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD24A5B59020828B5715C3A2 /* StickerShelfViewModel.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		1F5F7E0555095567F5C2319D /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		2F92F5475FAF23F18DAD5A17 /* InteractiveImageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InteractiveImageView.swift; sourceTree = "<group>"; };
+		37DD548986CDADC7A7278478 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		414CA623B37C9738598AB336 /* LiftLabApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiftLabApp.swift; sourceTree = "<group>"; };
+		5219BCFDAD15242B43A52F8C /* ImageAnalysisService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageAnalysisService.swift; sourceTree = "<group>"; };
+		53118292F4E71AA43DD3B6D7 /* StickerShelfView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StickerShelfView.swift; sourceTree = "<group>"; };
+		58B2E3AA6D4E5E9F08C74033 /* AnalyzeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnalyzeView.swift; sourceTree = "<group>"; };
+		67AEA5EAC3535280D994F505 /* AnalyzeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnalyzeViewModel.swift; sourceTree = "<group>"; };
+		7E7B8C8288E27B30E7C88895 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		8E61F9AE842770EA34C1D3AE /* StickerStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StickerStore.swift; sourceTree = "<group>"; };
+		9C7B1E9B864786FA9214C655 /* LiftLab.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = LiftLab.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BA69CE05B383E3ECF2CFD507 /* LiftLab.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = LiftLab.entitlements; sourceTree = "<group>"; };
+		DD24A5B59020828B5715C3A2 /* StickerShelfViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StickerShelfViewModel.swift; sourceTree = "<group>"; };
+		DFB1D16198FBADC0275159ED /* RootTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootTabView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		10BFB076785810252681DBB5 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				5219BCFDAD15242B43A52F8C /* ImageAnalysisService.swift */,
+				8E61F9AE842770EA34C1D3AE /* StickerStore.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		131D15ED5160DFD6EF16AC87 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				67AEA5EAC3535280D994F505 /* AnalyzeViewModel.swift */,
+				DD24A5B59020828B5715C3A2 /* StickerShelfViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		1EE916433A4861C6DA2F5531 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				1F5F7E0555095567F5C2319D /* Models.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		433AD696AC5C50C1DBEEC45C /* App */ = {
+			isa = PBXGroup;
+			children = (
+				414CA623B37C9738598AB336 /* LiftLabApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		48FB7F837A27A60AA7AA5B43 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				9C7B1E9B864786FA9214C655 /* LiftLab.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A2F9D996532AA60F72F839B4 = {
+			isa = PBXGroup;
+			children = (
+				DB53A1F12B60E3C33F2021CE /* LiftLab */,
+				48FB7F837A27A60AA7AA5B43 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		B1A958194C04BEBC199FFED2 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				58B2E3AA6D4E5E9F08C74033 /* AnalyzeView.swift */,
+				2F92F5475FAF23F18DAD5A17 /* InteractiveImageView.swift */,
+				DFB1D16198FBADC0275159ED /* RootTabView.swift */,
+				53118292F4E71AA43DD3B6D7 /* StickerShelfView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		DB53A1F12B60E3C33F2021CE /* LiftLab */ = {
+			isa = PBXGroup;
+			children = (
+				37DD548986CDADC7A7278478 /* Assets.xcassets */,
+				7E7B8C8288E27B30E7C88895 /* Info.plist */,
+				BA69CE05B383E3ECF2CFD507 /* LiftLab.entitlements */,
+				433AD696AC5C50C1DBEEC45C /* App */,
+				1EE916433A4861C6DA2F5531 /* Models */,
+				10BFB076785810252681DBB5 /* Services */,
+				131D15ED5160DFD6EF16AC87 /* ViewModels */,
+				B1A958194C04BEBC199FFED2 /* Views */,
+			);
+			path = LiftLab;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		D465592498D9167A67E638DE /* LiftLab */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6C7AA64970BAEA2FF8C55482 /* Build configuration list for PBXNativeTarget "LiftLab" */;
+			buildPhases = (
+				EB25EA587DC27B4B7F6326EB /* Sources */,
+				D28C6D88F7BDDF755B20F32A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LiftLab;
+			packageProductDependencies = (
+			);
+			productName = LiftLab;
+			productReference = 9C7B1E9B864786FA9214C655 /* LiftLab.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		33DC04491E71A5AFC39CD292 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					D465592498D9167A67E638DE = {
+						DevelopmentTeam = "";
+					};
+				};
+			};
+			buildConfigurationList = EB8C2400D4D564852F16C4B3 /* Build configuration list for PBXProject "LiftLab" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = A2F9D996532AA60F72F839B4;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D465592498D9167A67E638DE /* LiftLab */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		D28C6D88F7BDDF755B20F32A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C9D2D9E29228C625F3790B42 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		EB25EA587DC27B4B7F6326EB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5805140F9BCA0AF835CCC5ED /* AnalyzeView.swift in Sources */,
+				86506554058ECF0ED814A4B7 /* AnalyzeViewModel.swift in Sources */,
+				4BEA1BCA6CCC709AEE93CE59 /* ImageAnalysisService.swift in Sources */,
+				D3A53D7012C8801EEDC34BCB /* InteractiveImageView.swift in Sources */,
+				297F6B5B84A67F81AAD4E7A8 /* LiftLabApp.swift in Sources */,
+				C55C3B33AA3D5FFFA656F619 /* Models.swift in Sources */,
+				3A5D051C4507260AF21522B9 /* RootTabView.swift in Sources */,
+				0E998235E7AF433E954571A5 /* StickerShelfView.swift in Sources */,
+				D56363173917529B12EF68D5 /* StickerShelfViewModel.swift in Sources */,
+				2C28DC91EA5FEBB693BFE7EC /* StickerStore.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		6BABE9FB8CA5422EB68C4357 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		891352B6B1F4904465AF4148 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = LiftLab/LiftLab.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = LiftLab/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ryankaya.liftlab;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		AB8B7C3E18F7954E7CE69280 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = LiftLab/LiftLab.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = LiftLab/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ryankaya.liftlab;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		D0F91CD394B0080888FBE562 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		6C7AA64970BAEA2FF8C55482 /* Build configuration list for PBXNativeTarget "LiftLab" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AB8B7C3E18F7954E7CE69280 /* Debug */,
+				891352B6B1F4904465AF4148 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		EB8C2400D4D564852F16C4B3 /* Build configuration list for PBXProject "LiftLab" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6BABE9FB8CA5422EB68C4357 /* Debug */,
+				D0F91CD394B0080888FBE562 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 33DC04491E71A5AFC39CD292 /* Project object */;
+}
